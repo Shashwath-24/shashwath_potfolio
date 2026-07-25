@@ -1,0 +1,636 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shashwath | AI & Machine Learning Engineer</title>
+  <meta name="description" content="Portfolio of Shashwath - Aspiring AI & Machine Learning Engineer specializing in Computer Vision, Deep Learning, NLP & Generative AI.">
+  
+  <!-- Google Fonts & Phosphor Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Neural Network Particle Canvas Background -->
+  <canvas id="neural-canvas"></canvas>
+
+  <!-- Glassmorphic Navigation Bar -->
+  <nav class="navbar">
+    <div class="container navbar-container">
+      <a href="#" class="logo">
+        <div class="logo-icon"><i class="ph-bold ph-brain"></i></div>
+        <span>SHASHWATH</span>
+      </a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#certifications" class="nav-link">Certifications</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <!-- Direct Resume Download Button -->
+      <a href="Shashwath_Resume.pdf" download="Shashwath_Resume.pdf" class="nav-cta-btn" id="nav-resume-btn">
+        <i class="ph-bold ph-download-simple"></i> Download Resume
+      </a>
+
+      <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle menu">
+        <i class="ph-bold ph-list"></i>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="container">
+      <div class="hero-grid">
+        <div class="hero-content">
+          <div class="badge-status">
+            <span class="pulse-dot"></span>
+            Available for AI & Machine Learning Roles
+          </div>
+          <h1 class="hero-title">Hi, I'm <span class="gradient-text">SHASHWATH</span></h1>
+          <p class="hero-subtitle">Aspiring AI & Machine Learning Engineer</p>
+          <p class="hero-description">
+            Passionate B.Tech student in Artificial Intelligence & Machine Learning. Focused on solving complex real-world problems through Deep Learning, Computer Vision, Generative AI, and Natural Language Processing.
+          </p>
+
+          <div class="hero-actions">
+            <!-- Direct Download Link -->
+            <a href="Shashwath_Resume.pdf" download="Shashwath_Resume.pdf" class="btn-primary" id="hero-download-btn">
+              <i class="ph-bold ph-file-arrow-down"></i> Download Resume
+            </a>
+            <a href="#projects" class="btn-secondary">
+              <i class="ph-bold ph-squares-four"></i> Explore Projects
+            </a>
+          </div>
+
+          <div class="hero-socials">
+            <a href="tel:+918217258591" class="social-icon-btn" title="Call Me">
+              <i class="ph-bold ph-phone"></i>
+            </a>
+            <a href="mailto:shashwathpoojary8@gmail.com" class="social-icon-btn" title="Email Me">
+              <i class="ph-bold ph-envelope"></i>
+            </a>
+            <a href="https://github.com/Shashwath-24" target="_blank" rel="noopener" class="social-icon-btn" title="GitHub Profile">
+              <i class="ph-bold ph-github-logo"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/shashwath-poojary" target="_blank" rel="noopener" class="social-icon-btn" title="LinkedIn Profile">
+              <i class="ph-bold ph-linkedin-logo"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-image-wrapper">
+          <div class="photo-card">
+            <img src="shashwath_photo.jpg" alt="Shashwath - AI & Machine Learning Engineer">
+            
+            <div class="floating-badge badge-top-left">
+              <i class="ph-bold ph-cpu" style="color: #DCC3AA; font-size: 1.2rem;"></i>
+              <span>AI & ML Specialist</span>
+            </div>
+
+            <div class="floating-badge badge-bottom-right">
+              <i class="ph-bold ph-graduation-cap" style="color: #DCC3AA; font-size: 1.2rem;"></i>
+              <span>B.Tech CGPA: 8.53</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quick Stats Ribbon -->
+  <section class="stats-section">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-icon"><i class="ph-bold ph-student"></i></div>
+          <div>
+            <div class="stat-val">8.53 / 8.68</div>
+            <div class="stat-lbl">B.Tech & Diploma CGPA</div>
+          </div>
+        </div>
+
+        <div class="stat-card">
+          <div class="stat-icon"><i class="ph-bold ph-lightbulb"></i></div>
+          <div>
+            <div class="stat-val">3+ Core</div>
+            <div class="stat-lbl">AI/ML Projects</div>
+          </div>
+        </div>
+
+        <div class="stat-card">
+          <div class="stat-icon"><i class="ph-bold ph-briefcase"></i></div>
+          <div>
+            <div class="stat-val">Stovekraft</div>
+            <div class="stat-lbl">Internship Experience</div>
+          </div>
+        </div>
+
+        <div class="stat-card">
+          <div class="stat-icon"><i class="ph-bold ph-certificate"></i></div>
+          <div>
+            <div class="stat-val">Azure & Salesforce</div>
+            <div class="stat-lbl">Industry Certifications</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About / Career Objective -->
+  <section class="section-padding" id="about">
+    <div class="container">
+      <div class="section-title-wrap">
+        <span class="section-tag">Career Overview</span>
+        <h2 class="section-title">Career Objective</h2>
+        <p class="section-subtitle">Dedicated to creating intelligent algorithms and scalable AI systems</p>
+      </div>
+
+      <div class="objective-card">
+        <div class="quote-icon"><i class="ph-bold ph-quotes"></i></div>
+        <p class="objective-text">
+          Aspiring AI and Machine Learning Engineer with a strong foundation in Artificial Intelligence, Machine Learning, Deep Learning, and Computer Vision. Seeking an opportunity to apply my technical skills, solve real-world problems, and contribute to innovative projects while continuously learning and growing as an AI professional.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Matrix -->
+  <section class="section-padding" id="skills">
+    <div class="container">
+      <div class="section-title-wrap">
+        <span class="section-tag">Technical Competencies</span>
+        <h2 class="section-title">Skills & Expertise</h2>
+        <p class="section-subtitle">Core programming languages, AI/ML frameworks, and engineering tools</p>
+      </div>
+
+      <div class="skills-tabs">
+        <button class="tab-btn active" data-filter="all">All Skills</button>
+        <button class="tab-btn" data-filter="aiml">AI / ML</button>
+        <button class="tab-btn" data-filter="prog">Programming</button>
+        <button class="tab-btn" data-filter="tools">Tools & Environments</button>
+      </div>
+
+      <div class="skills-grid" id="skills-container">
+        <!-- Programming -->
+        <div class="skill-card" data-category="prog">
+          <div class="skill-header">
+            <div class="skill-icon-box"><i class="ph-bold ph-code"></i></div>
+            <div>
+              <div class="skill-name">Python</div>
+              <div class="skill-category-tag">Programming Language</div>
+            </div>
+          </div>
+          <div class="skill-pills">
+            <span class="skill-chip">Primary Language</span>
+            <span class="skill-chip">AI/ML Core</span>
+            <span class="skill-chip">Data Analytics</span>
+          </div>
+        </div>
+
+        <div class="skill-card" data-category="prog">
+          <div class="skill-header">
+            <div class="skill-icon-box"><i class="ph-bold ph-coffee"></i></div>
+            <div>
+              <div class="skill-name">Java</div>
+              <div class="skill-category-tag">Programming Language</div>
+            </div>
+          </div>
+          <div class="skill-pills">
+            <span class="skill-chip">OOP Concepts</span>
+            <span class="skill-chip">Data Structures</span>
+          </div>
+        </div>
+
+        <div class="skill-card" data-category="prog">
+          <div class="skill-header">
+            <div class="skill-icon-box"><i class="ph-bold ph-file-html"></i></div>
+            <div>
+              <div class="skill-name">HTML & JavaScript</div>
+              <div class="skill-category-tag">Web Technologies</div>
+            </div>
+          </div>
+          <div class="skill-pills">
+            <span class="skill-chip">Frontend Design</span>
+            <span class="skill-chip">Interactive Dashboards</span>
+          </div>
+        </div>
+
+        <div class="skill-card" data-category="prog">
+          <div class="skill-header">
+            <div class="skill-icon-box"><i class="ph-bold ph-terminal-window"></i></div>
+            <div>
+              <div class="skill-name">C & C++</div>
+              <div class="skill-category-tag">Systems Programming</div>
+            </div>
+          </div>
+          <div class="skill-pills">
+            <span class="skill-chip">System Fundamentals</span>
+            <span class="skill-chip">Algorithm Optimization</span>
+          </div>
+        </div>
+
+        <!-- AI/ML -->
+        <div class="skill-card" data-category="aiml">
+          <div class="skill-header">
+            <div class="skill-icon-box"><i class="ph-bold ph-brain"></i></div>
+            <div>
+              <div class="skill-name">Machine Learning</div>
+              <div class="skill-category-tag">Core Domain</div>
+            </div>
+          </div>
+          <div class="skill-pills">
+            <span class="skill-chip">Supervised Learning</span>
+            <span class="skill-chip">Regression & Classification</span>
+            <span class="skill-chip">Data Preprocessing</span>
+          </div>
+        </div>
+
+        <div class="skill-card" data-category="aiml">
+          <div class="skill-header">
+            <div class="skill-icon-box"><i class="ph-bold ph-chart-line-up"></i></div>
+            <div>
+              <div class="skill-name">Deep Learning</div>
+              <div class="skill-category-tag">Neural Networks</div>
+            </div>
+          </div>
+          <div class="skill-pills">
+            <span class="skill-chip">CNN Encoder</span>
+            <span class="skill-chip">LSTM Decoder</span>
+            <span class="skill-chip">Neural Architectures</span>
+          </div>
+        </div>
+
+        <div class="skill-card" data-category="aiml">
+          <div class="skill-header">
+            <div class="skill-icon-box"><i class="ph-bold ph-sparkle"></i></div>
+            <div>
+              <div class="skill-name">Generative AI</div>
+              <div class="skill-category-tag">Advanced AI</div>
+            </div>
+          </div>
+          <div class="skill-pills">
+            <span class="skill-chip">LLMs & Captioning</span>
+            <span class="skill-chip">Feature Extraction</span>
+          </div>
+        </div>
+
+        <div class="skill-card" data-category="aiml">
+          <div class="skill-header">
+            <div class="skill-icon-box"><i class="ph-bold ph-eye"></i></div>
+            <div>
+              <div class="skill-name">OpenCV & Vision</div>
+              <div class="skill-category-tag">Computer Vision</div>
+            </div>
+          </div>
+          <div class="skill-pills">
+            <span class="skill-chip">Face Recognition</span>
+            <span class="skill-chip">Gaze Tracking</span>
+            <span class="skill-chip">Object Detection</span>
+          </div>
+        </div>
+
+        <div class="skill-card" data-category="aiml">
+          <div class="skill-header">
+            <div class="skill-icon-box"><i class="ph-bold ph-chat-centered-dots"></i></div>
+            <div>
+              <div class="skill-name">NLP</div>
+              <div class="skill-category-tag">Text Processing</div>
+            </div>
+          </div>
+          <div class="skill-pills">
+            <span class="skill-chip">Tokenization</span>
+            <span class="skill-chip">Beam Search</span>
+            <span class="skill-chip">Text Mining</span>
+          </div>
+        </div>
+
+        <!-- Tools -->
+        <div class="skill-card" data-category="tools">
+          <div class="skill-header">
+            <div class="skill-icon-box"><i class="ph-bold ph-tree-structure"></i></div>
+            <div>
+              <div class="skill-name">VS Code & Colab</div>
+              <div class="skill-category-tag">Development Environments</div>
+            </div>
+          </div>
+          <div class="skill-pills">
+            <span class="skill-chip">VS Code</span>
+            <span class="skill-chip">Jupyter Notebook</span>
+            <span class="skill-chip">Google Colab</span>
+            <span class="skill-chip">Anaconda</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Showcase -->
+  <section class="section-padding" id="projects">
+    <div class="container">
+      <div class="section-title-wrap">
+        <span class="section-tag">Featured Work</span>
+        <h2 class="section-title">Projects & Applications</h2>
+        <p class="section-subtitle">Real-world AI models, computer vision systems, and predictive algorithms</p>
+      </div>
+
+      <div class="projects-grid">
+        <!-- Project 1 -->
+        <div class="project-card">
+          <div class="project-banner">
+            <i class="ph-bold ph-trend-up project-banner-icon"></i>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">Stock Market Price Prediction</h3>
+            <p class="project-desc">
+              Developed a stock price prediction model using Machine Learning and live market data. Preprocessed data, trained models for accuracy, and visualized stock trends.
+            </p>
+            <ul class="project-highlights">
+              <li><i class="ph-bold ph-check"></i> ML regression models trained on live market streams</li>
+              <li><i class="ph-bold ph-check"></i> Advanced data preprocessing & feature scaling</li>
+              <li><i class="ph-bold ph-check"></i> Interactive graphical interface for trend analysis</li>
+            </ul>
+            <div class="project-tags">
+              <span class="project-tag">Machine Learning</span>
+              <span class="project-tag">Python</span>
+              <span class="project-tag">Live Market Data</span>
+              <span class="project-tag">Data Visualization</span>
+            </div>
+            <div class="project-actions">
+              <button class="btn-project-detail" onclick="openProjectModal('stock')">
+                <i class="ph-bold ph-info"></i> View Project Details
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-card">
+          <div class="project-banner">
+            <i class="ph-bold ph-shield-check project-banner-icon"></i>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">AI-Based Virtual Invigilator System</h3>
+            <p class="project-desc">
+              Developed an AI-powered exam monitoring system using Python and OpenCV. Implemented face recognition, gaze tracking, object detection, and audio monitoring with suspicious activity reports.
+            </p>
+            <ul class="project-highlights">
+              <li><i class="ph-bold ph-check"></i> Real-time Face Recognition & Gaze Tracking</li>
+              <li><i class="ph-bold ph-check"></i> Unauthorized object detection & audio monitoring</li>
+              <li><i class="ph-bold ph-check"></i> Automated suspicious activity report generator</li>
+            </ul>
+            <div class="project-tags">
+              <span class="project-tag">Computer Vision</span>
+              <span class="project-tag">OpenCV</span>
+              <span class="project-tag">Python</span>
+              <span class="project-tag">Face Recognition</span>
+            </div>
+            <div class="project-actions">
+              <button class="btn-project-detail" onclick="openProjectModal('invigilator')">
+                <i class="ph-bold ph-info"></i> View Project Details
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="project-card">
+          <div class="project-banner">
+            <i class="ph-bold ph-image-square project-banner-icon"></i>
+          </div>
+          <div class="project-body">
+            <h3 class="project-title">Deep Learning Image Captioning</h3>
+            <p class="project-desc">
+              Built an image captioning model using CNN encoder and LSTM decoder. Extracted image features using InceptionV3 and implemented preprocessing, tokenization, and beam-search generation.
+            </p>
+            <ul class="project-highlights">
+              <li><i class="ph-bold ph-check"></i> Feature extraction with InceptionV3 deep model</li>
+              <li><i class="ph-bold ph-check"></i> Natural Language tokenization & preprocessing</li>
+              <li><i class="ph-bold ph-check"></i> Beam-search sequence decoding for accurate captions</li>
+            </ul>
+            <div class="project-tags">
+              <span class="project-tag">Deep Learning</span>
+              <span class="project-tag">CNN + LSTM</span>
+              <span class="project-tag">InceptionV3</span>
+              <span class="project-tag">NLP</span>
+            </div>
+            <div class="project-actions">
+              <button class="btn-project-detail" onclick="openProjectModal('caption')">
+                <i class="ph-bold ph-info"></i> View Project Details
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Internship Experience -->
+  <section class="section-padding" id="experience">
+    <div class="container">
+      <div class="section-title-wrap">
+        <span class="section-tag">Industry Experience</span>
+        <h2 class="section-title">Internship Experience</h2>
+        <p class="section-subtitle">Practical engineering experience in quality assurance and defect root-cause analysis</p>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="experience-card">
+            <div class="exp-header">
+              <div>
+                <h3 class="company-name">Stovekraft Private Limited</h3>
+                <p class="exp-role">Quality Inspection & Engineering Intern</p>
+              </div>
+              <span class="exp-date">Jan 2024 – Apr 2024</span>
+            </div>
+            <ul class="exp-bullets">
+              <li>Performed product quality inspections to ensure compliance with manufacturing standards.</li>
+              <li>Identified defects and assisted in root cause analysis for quality improvement.</li>
+              <li>Maintained inspection reports and collaborated with production teams to resolve quality issues.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education & Certifications -->
+  <section class="section-padding" id="education">
+    <div class="container">
+      <div class="section-title-wrap">
+        <span class="section-tag">Academic Background</span>
+        <h2 class="section-title">Education & Qualifications</h2>
+        <p class="section-subtitle">Strong foundation in Artificial Intelligence, ML, and Engineering fundamentals</p>
+      </div>
+
+      <div class="edu-grid">
+        <div class="edu-card">
+          <span class="edu-badge">2024 – Present</span>
+          <h3 class="edu-school">N.M.A.M Institute of Technology</h3>
+          <p class="edu-degree">Bachelor of Technology in Artificial Intelligence and Machine Learning</p>
+          <div class="edu-cgpa">
+            <i class="ph-bold ph-star" style="color: #541A1A;"></i> CGPA: 8.53
+          </div>
+        </div>
+
+        <div class="edu-card">
+          <span class="edu-badge">2021 – 2024</span>
+          <h3 class="edu-school">SNM Polytechnic</h3>
+          <p class="edu-degree">Diploma in Electrical and Electronics Engineering</p>
+          <div class="edu-cgpa">
+            <i class="ph-bold ph-star" style="color: #541A1A;"></i> CGPA: 8.68
+          </div>
+        </div>
+      </div>
+
+      <!-- Certifications -->
+      <div class="section-title-wrap" id="certifications" style="margin-top: 3rem; margin-bottom: 2.5rem;">
+        <span class="section-tag">Verified Credentials</span>
+        <h2 class="section-title">Certifications</h2>
+      </div>
+
+      <div class="cert-grid">
+        <div class="cert-card">
+          <div class="cert-icon"><i class="ph-bold ph-cloud"></i></div>
+          <div>
+            <h4 class="cert-title">Microsoft Azure</h4>
+            <p class="cert-org">Computer Networking and Cloud Services</p>
+          </div>
+        </div>
+
+        <div class="cert-card">
+          <div class="cert-icon"><i class="ph-bold ph-path"></i></div>
+          <div>
+            <h4 class="cert-title">Salesforce</h4>
+            <p class="cert-org">Trailblazer Profile</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section-padding" id="contact">
+    <div class="container">
+      <div class="section-title-wrap">
+        <span class="section-tag">Get In Touch</span>
+        <h2 class="section-title">Contact Me</h2>
+        <p class="section-subtitle">Interested in collaborating or discussing AI/ML opportunities? Feel free to reach out!</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info-card">
+          <h3 style="font-size: 1.4rem; font-weight: 800; margin-bottom: 1.5rem; color: #541A1A;">Direct Contact Information</h3>
+          
+          <div class="contact-item">
+            <div class="contact-icon-box"><i class="ph-bold ph-phone"></i></div>
+            <div>
+              <div class="contact-label">Phone Number</div>
+              <a href="tel:+918217258591" class="contact-value">(+91) 8217258591</a>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon-box"><i class="ph-bold ph-envelope"></i></div>
+            <div>
+              <div class="contact-label">Email Address</div>
+              <a href="mailto:shashwathpoojary8@gmail.com" class="contact-value">shashwathpoojary8@gmail.com</a>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon-box"><i class="ph-bold ph-github-logo"></i></div>
+            <div>
+              <div class="contact-label">GitHub</div>
+              <a href="https://github.com/Shashwath-24" target="_blank" rel="noopener" class="contact-value">github.com/Shashwath-24</a>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon-box"><i class="ph-bold ph-linkedin-logo"></i></div>
+            <div>
+              <div class="contact-label">LinkedIn</div>
+              <a href="https://www.linkedin.com/in/shashwath-poojary" target="_blank" rel="noopener" class="contact-value">linkedin.com/in/shashwath-poojary</a>
+            </div>
+          </div>
+
+          <!-- Resume Download Callout Card inside Contact -->
+          <div style="margin-top: 2rem; padding: 1.25rem; background: rgba(84, 26, 26, 0.08); border: 1px solid var(--border-subtle); border-radius: 14px;">
+            <p style="font-size: 0.9rem; color: #541A1A; margin-bottom: 0.8rem; font-weight: 500;">
+              Need a copy of my formal resume for offline review?
+            </p>
+            <a href="Shashwath_Resume.pdf" download="Shashwath_Resume.pdf" class="btn-primary" style="width: 100%; justify-content: center; font-size: 0.9rem;">
+              <i class="ph-bold ph-file-pdf"></i> Download Official Resume (PDF)
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-form-card">
+          <h3 style="font-size: 1.4rem; font-weight: 800; margin-bottom: 1.5rem; color: #541A1A;">Send a Message</h3>
+          <form id="contact-form">
+            <div class="form-group">
+              <label class="form-label" for="form-name">Your Full Name</label>
+              <input type="text" id="form-name" class="form-control" placeholder="John Doe" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="form-email">Your Email Address</label>
+              <input type="email" id="form-email" class="form-control" placeholder="john@example.com" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="form-subject">Subject</label>
+              <input type="text" id="form-subject" class="form-control" placeholder="Project Inquiry / Job Opportunity" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="form-message">Message</label>
+              <textarea id="form-message" class="form-control" rows="4" placeholder="Hello Shashwath, I would like to discuss..." required></textarea>
+            </div>
+            <button type="submit" class="btn-primary" style="width: 100%; justify-content: center;">
+              <i class="ph-bold ph-paper-plane-tilt"></i> Send Message
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Project Detail Modal -->
+  <div class="modal-overlay" id="project-modal">
+    <div class="modal-card">
+      <button class="modal-close-btn" onclick="closeProjectModal()">✕</button>
+      <div id="modal-content">
+        <!-- Injected via JavaScript -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-flex">
+      <div class="footer-copy">
+        © <span id="year-span"></span> <strong>Shashwath</strong>. All Rights Reserved. Built with AI & Passion.
+      </div>
+      <div>
+        <a href="#home" style="color: #541A1A; text-decoration: none; font-size: 0.9rem; font-weight: 700;">
+          Back to Top ↑
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Main JavaScript File -->
+  <script src="app.js"></script>
+</body>
+</html>
